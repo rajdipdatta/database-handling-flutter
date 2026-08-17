@@ -1,0 +1,26 @@
+name: emp_database
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.5.0
+  path: ^1.9.1
+  rename_app: ^1.6.5
+  sqflite: ^2.4.2
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  change_app_package_name: ^1.5.0
+
+
+flutter:
+  uses-material-design: true
